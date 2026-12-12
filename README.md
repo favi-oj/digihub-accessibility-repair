@@ -674,11 +674,32 @@ The final homepage achieved a Lighthouse accessibility score of 100/100.
 
 Although these results demonstrate improvements in HTML quality and accessibility, automated testing does not guarantee complete accessibility or WCAG compliance.
 
+
 ## 14. Project Links
 
-- GitHub Repository: Pending publication.
-- Live Repaired Website: Pending publication.
-- Services Page: Pending publication.
+### GitHub Repository
+
+[HTML Accessibility Repair Repository](https://github.com/favi-oj/digihub-accessibility-repair)
+
+### Project Source Files
+
+- [Original Inaccessible HTML](original.html)
+- [Repaired Accessible Homepage](index.html)
+- [Accessible Services Page](services.html)
+
+### MDN Accessibility Exercises
+
+- [Exercise 1: Semantic HTML](mdn-exercises/accessibility-1.html)
+- [Exercise 2: Accessible Forms](mdn-exercises/accessibility-2.html)
+- [Exercise 3: Accessible Links](mdn-exercises/accessibility-3.html)
+- [Exercise 4: Accessible Images](mdn-exercises/accessibility-4.html)
+- [Exercise 4: CSS Decorative Image Alternative](mdn-exercises/accessibility-4-css.html)
+
+### Live Website
+
+Status: Pending GitHub Pages publication.
+
+The live website link will be added after successful deployment and verification.
 
 ## 15. Resources
 
