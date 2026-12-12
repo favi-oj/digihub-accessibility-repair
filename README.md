@@ -161,7 +161,12 @@ H1: Welcome to Our Company
 #### Original Markup
 
 ```html
-<img src="team.jpg">
+<img
+    src="images/team.jpg"
+    alt="Team members working together in an office"
+    width="600"
+    height="400"
+>
 ```
 
 #### Accessibility and Semantic Problem
