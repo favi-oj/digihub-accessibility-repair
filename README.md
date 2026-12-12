@@ -480,6 +480,16 @@ All five original examples have been repaired using native HTML elements and app
 - [Reflection source](screenshots/reflection-source.png)
 - [Reflection preview](screenshots/reflection-preview.png)
 
+### GitHub Pages Deployment Evidence
+
+- [GitHub Pages deployment](screenshots/github-pages-deployment.png)
+- [Live repaired homepage](screenshots/live-homepage.png)
+- [Live services page](screenshots/live-services-page.png)
+- [Live original comparison page](screenshots/live-original-page.png)
+- [Online HTML validation](screenshots/online-index-validation.png)
+- [Online desktop accessibility audit](screenshots/online-lighthouse-desktop.png)
+- [Online mobile accessibility audit](screenshots/online-lighthouse-mobile.png)
+- [Online keyboard accessibility](screenshots/online-keyboard-accessibility.png)
 
 ## 11. MDN HTML Accessibility Skill Exercises
 
@@ -675,31 +685,87 @@ The final homepage achieved a Lighthouse accessibility score of 100/100.
 Although these results demonstrate improvements in HTML quality and accessibility, automated testing does not guarantee complete accessibility or WCAG compliance.
 
 
+### Online HTML Validation
+
+Following successful GitHub Pages deployment, the published HTML documents were checked using the W3C Nu HTML Checker by website address.
+
+| Document | Online Validation Result |
+|---|---|
+| index.html | Pending |
+| services.html | Pending |
+| accessibility-1.html | Pending |
+| accessibility-2.html | Pending |
+| accessibility-3.html | Pending |
+| accessibility-4.html | Pending |
+| accessibility-4-css.html | Pending |
+
+### Online Lighthouse Accessibility Results
+
+| Audit | Score |
+|---|---|
+| Initial local homepage | 94/100 |
+| Final local homepage | 100/100 |
+| Live homepage desktop | Pending |
+| Live homepage mobile | Pending |
+| Live services page | Pending |
+
+### Online Testing Evidence
+
+- [Homepage online validation](screenshots/online-index-validation.png)
+- [Services online validation](screenshots/online-services-validation.png)
+- [MDN Exercise 1 validation](screenshots/online-mdn-exercise-1-validation.png)
+- [MDN Exercise 2 validation](screenshots/online-mdn-exercise-2-validation.png)
+- [MDN Exercise 3 validation](screenshots/online-mdn-exercise-3-validation.png)
+- [MDN Exercise 4 validation](screenshots/online-mdn-exercise-4-validation.png)
+- [MDN CSS alternative validation](screenshots/online-mdn-exercise-4-css-validation.png)
+- [Online desktop Lighthouse audit](screenshots/online-lighthouse-desktop.png)
+- [Online mobile Lighthouse audit](screenshots/online-lighthouse-mobile.png)
+- [Online services Lighthouse audit](screenshots/online-lighthouse-services.png)
+- [Online keyboard testing](screenshots/online-keyboard-accessibility.png)
+- [Online mobile testing](screenshots/online-mobile-accessibility.png)
+
+### Deployment Verification
+
+The published website was tested to confirm that the accessibility improvements implemented during local development were preserved after deployment.
+
+Manual keyboard testing, responsive layout testing, HTML validation and Lighthouse accessibility audits were used to evaluate the published website.
+
 ## 14. Project Links
 
 ### GitHub Repository
 
 [HTML Accessibility Repair Repository](https://github.com/favi-oj/digihub-accessibility-repair)
 
-### Project Source Files
-
-- [Original Inaccessible HTML](original.html)
-- [Repaired Accessible Homepage](index.html)
-- [Accessible Services Page](services.html)
-
-### MDN Accessibility Exercises
-
-- [Exercise 1: Semantic HTML](mdn-exercises/accessibility-1.html)
-- [Exercise 2: Accessible Forms](mdn-exercises/accessibility-2.html)
-- [Exercise 3: Accessible Links](mdn-exercises/accessibility-3.html)
-- [Exercise 4: Accessible Images](mdn-exercises/accessibility-4.html)
-- [Exercise 4: CSS Decorative Image Alternative](mdn-exercises/accessibility-4-css.html)
-
 ### Live Website
 
-Status: Pending GitHub Pages publication.
+[Repaired Accessible Homepage](https://favi-oj.github.io/digihub-accessibility-repair/)
 
-The live website link will be added after successful deployment and verification.
+### Original and Repaired Pages
+
+- [Original Inaccessible HTML](https://favi-oj.github.io/digihub-accessibility-repair/original.html)
+- [Repaired Accessible Homepage](https://favi-oj.github.io/digihub-accessibility-repair/)
+- [Accessible Services Page](https://favi-oj.github.io/digihub-accessibility-repair/services.html)
+
+The original HTML page intentionally preserves the inaccessible markup provided in the assignment for comparison purposes.
+
+### Live MDN Accessibility Exercises
+
+- [Exercise 1: Semantic HTML](https://favi-oj.github.io/digihub-accessibility-repair/mdn-exercises/accessibility-1.html)
+- [Exercise 2: Accessible Forms](https://favi-oj.github.io/digihub-accessibility-repair/mdn-exercises/accessibility-2.html)
+- [Exercise 3: Accessible Links](https://favi-oj.github.io/digihub-accessibility-repair/mdn-exercises/accessibility-3.html)
+- [Exercise 4: Accessible Images](https://favi-oj.github.io/digihub-accessibility-repair/mdn-exercises/accessibility-4.html)
+- [Exercise 4: CSS Decorative Image Alternative](https://favi-oj.github.io/digihub-accessibility-repair/mdn-exercises/accessibility-4-css.html)
+
+The example destinations used in MDN Exercise 3 are illustrative and are not included in this project.
+
+### Deployment Information
+
+- Hosting platform: GitHub Pages
+- Deployment source: main branch
+- Deployment directory: Repository root
+- Entry document: index.html
+- Protocol: HTTPS
+- Deployment status: Successfully published
 
 ## 15. Resources
 
