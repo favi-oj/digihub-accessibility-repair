@@ -22,6 +22,7 @@ The repaired webpage uses meaningful HTML semantics without relying on additiona
 - Understand the difference between buttons and links.
 - Complete the MDN HTML accessibility skill exercises.
 
+
 ## 3. Project File Structure
 
 ```text
@@ -32,6 +33,12 @@ digihub-accessibility-repair/
 ├── README.md
 ├── images/
 │   └── team.jpg
+├── mdn-exercises/
+│   ├── accessibility-1.html
+│   ├── accessibility-2.html
+│   ├── accessibility-3.html
+│   ├── accessibility-4.html
+│   └── accessibility-4-css.html
 └── screenshots/
     └── Accessibility testing evidence
 ```
@@ -41,11 +48,12 @@ digihub-accessibility-repair/
 | File or Folder | Description |
 |---|---|
 | original.html | Preserves the intentionally inaccessible markup. |
-| index.html | Contains the repaired and accessible HTML webpage. |
+| index.html | Contains the repaired accessible homepage. |
 | services.html | Provides a working destination for the services link. |
-| README.md | Documents the repairs, explanations, and testing results. |
+| README.md | Documents the repairs, explanations, reflection and testing results. |
 | images/ | Contains the team photograph. |
-| screenshots/ | Contains evidence of accessibility testing. |
+| mdn-exercises/ | Contains the four completed MDN exercises and CSS alternative. |
+| screenshots/ | Contains repair, validation, accessibility and deployment evidence. |
 
 ## 4. Original and Repaired HTML Comparisons
 
@@ -161,9 +169,9 @@ H1: Welcome to Our Company
 #### Original Markup
 
 ```html
-<img
-    src="images/team.jpg"
-    alt="Team members working together in an office"
+<img 
+    src="team.jpg"
+    alt="Team members working together at a desk with headphones in a modern office setting."
     width="600"
     height="400"
 >
@@ -690,19 +698,21 @@ The final homepage achieved a Lighthouse accessibility score of 100/100.
 Although these results demonstrate improvements in HTML quality and accessibility, automated testing does not guarantee complete accessibility or WCAG compliance.
 
 
+
 ### Online HTML Validation
 
-Following successful GitHub Pages deployment, the published HTML documents were checked using the W3C Nu HTML Checker by website address.
+Following successful GitHub Pages deployment, all seven repaired HTML documents were checked using the W3C Nu HTML Checker by website address.
 
 | Document | Online Validation Result |
 |---|---|
-| index.html | Pending |
-| services.html | Pending |
-| accessibility-1.html | Pending |
-| accessibility-2.html | Pending |
-| accessibility-3.html | Pending |
-| accessibility-4.html | Pending |
-| accessibility-4-css.html | Pending |
+| index.html | No errors or warnings |
+| services.html | No errors or warnings |
+| accessibility-1.html | No errors or warnings |
+| accessibility-2.html | No errors or warnings |
+| accessibility-3.html | No errors or warnings |
+| accessibility-4.html | No errors or warnings |
+| accessibility-4-css.html | No errors or warnings |
+
 
 ### Online Lighthouse Accessibility Results
 
@@ -710,9 +720,17 @@ Following successful GitHub Pages deployment, the published HTML documents were 
 |---|---|
 | Initial local homepage | 94/100 |
 | Final local homepage | 100/100 |
-| Live homepage desktop | Pending |
-| Live homepage mobile | Pending |
-| Live services page | Pending |
+| Live homepage desktop | 100/100 |
+| Live homepage mobile | 100/100 |
+| Live services page | 100/100 |
+
+The published website retained the accessibility improvements implemented during local development.
+
+The live homepage achieved a Lighthouse accessibility score of 100/100 on both desktop and mobile.
+
+The services page also achieved an accessibility score of 100/100.
+
+Automated accessibility testing was supplemented with manual keyboard and responsive layout testing.
 
 ### Online Testing Evidence
 
