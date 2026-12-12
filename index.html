@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A repaired HTML webpage demonstrating semantic HTML and accessibility best practices.">
+    <title>HTML Accessibility Repair | DigiHub</title>
+
+    
+    <style>
+        /* Include padding in element dimensions */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Make images responsive */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Improve touch target size */
+        a[href],
+        button,
+        input {
+            min-width: 48px;
+            min-height: 48px;
+            padding: 12px;
+            font-size: 1rem;
+        }
+
+        /* Allow links to have a larger clickable area */
+        a[href] {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        /* Add spacing between navigation links */
+        nav ul {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        /* Improve button usability */
+        button {
+            cursor: pointer;
+        }
+
+        /* Improve form control spacing */
+        #login label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        #login input {
+            max-width: 100%;
+        }
+
+        /* Preserve visible keyboard focus */
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible {
+            outline: 3px solid #005fcc;
+            outline-offset: 3px;
+        }
+
+        /* Keep the popover usable on smaller screens */
+        #login-message {
+            max-width: calc(100% - 32px);
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Our Company</h1>
+
+        <p>
+            This webpage demonstrates accessible
+            and semantic HTML practices.
+        </p>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#login">Login</a></li>
+                <li><a href="#services">Our Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Us</h2>
+
+            <p>
+                We are a team committed to providing
+                accessible and user-friendly digital solutions.
+            </p>
+        </section>
+
+        <section id="team">
+            <h2>Our Team</h2>
+
+            <p>
+                Meet the people behind our company.
+            </p>
+
+            <img
+                src="images/team.jpg"
+                alt="Team members working together at a desk with headphones in a modern office setting."
+                width="600"
+                height="400"
+            >
+        </section>
+
+        
+        
+
+        <section id="login">
+            <h2>Login</h2>
+
+            <p>
+                This section demonstrates an accessible form label and native HTML login button. Use fictional information for this demonstration.
+            </p>
+
+            <div>
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                >
+            </div>
+
+            <p>
+                <button
+                    type="button"
+                    popovertarget="login-message"
+                >
+                    Login
+                </button>
+            </p>
+
+            <div id="login-message" popover>
+                <p>
+                    This is an accessibility demonstration. No account login has been performed.
+                </p>
+
+                <button
+                    type="button"
+                    popovertarget="login-message"
+                    popovertargetaction="hide"
+                >
+                    Close
+                </button>
+            </div>
+
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+
+            <p>
+                Learn more about the services we provide.
+            </p>
+
+            <p>
+                <a href="services.html">Explore Our Services</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Our Company.
+            Created for the DigiHub HTML Accessibility Repair Assignment.
+        </p>
+    </footer>
+
+</body>
+</html>
